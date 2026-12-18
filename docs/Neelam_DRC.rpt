@@ -1,0 +1,784 @@
+** Drc report for Neelam.kicad_pcb **
+** Created on 2026-12-18T17:47:47 **
+** Report includes: Errors, Warnings **
+
+** Found 249 DRC violations **
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.8950 mm, 86.2000 mm): Track [GND] on F.Cu, length 0.9617 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.8000 mm, 94.6000 mm): Track [GND] on F.Cu, length 0.8100 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(195.6500 mm, 72.5450 mm): Track [GND] on F.Cu, length 1.4000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(196.3500 mm, 73.2450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.4000 mm, 86.2000 mm): Track [GND] on F.Cu, length 0.5050 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(194.9500 mm, 73.2450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(195.6500 mm, 75.3450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(194.9500 mm, 73.2450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(195.6500 mm, 73.9450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(197.7500 mm, 73.2450 mm): Track [GND] on F.Cu, length 1.4000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.7900 mm, 88.0000 mm): Track [GND] on F.Cu, length 0.8100 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(196.3500 mm, 74.6450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.9900 mm, 94.6000 mm): Track [GND] on F.Cu, length 0.2828 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(197.7500 mm, 74.6450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(209.4000 mm, 56.6000 mm): Track [GND] on F.Cu, length 1.0000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(196.3500 mm, 73.2450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(195.6500 mm, 75.3450 mm): Track [GND] on F.Cu, length 1.4000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(195.6500 mm, 73.9450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(196.3500 mm, 74.6450 mm): Track [GND] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(159.4000 mm, 86.2000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(154.5800 mm, 84.8000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(181.2000 mm, 66.1000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(172.9000 mm, 84.8000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(189.1000 mm, 66.3800 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(159.6000 mm, 88.0000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(209.4000 mm, 56.6000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(183.4000 mm, 66.0500 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(152.4000 mm, 80.4500 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(175.8000 mm, 74.0000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(192.1350 mm, 83.9850 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(181.0000 mm, 93.4500 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(152.5750 mm, 64.6000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(154.3800 mm, 97.4000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(206.6000 mm, 66.3800 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(152.3000 mm, 74.5000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(152.3000 mm, 71.0000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(156.9250 mm, 73.3000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(213.9000 mm, 93.1500 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(212.8000 mm, 56.1500 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(175.2500 mm, 77.3000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(193.5200 mm, 88.4000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(210.0000 mm, 87.1500 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(154.0350 mm, 95.5200 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(155.0000 mm, 80.9000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(159.8000 mm, 94.6000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(170.8000 mm, 79.4475 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(156.9750 mm, 71.0000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(152.1000 mm, 78.0000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(181.6000 mm, 56.8000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(152.3750 mm, 68.0000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(158.2150 mm, 95.5200 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(185.0000 mm, 87.1500 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(156.1750 mm, 77.4000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(215.4000 mm, 56.2000 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(154.0350 mm, 86.8800 mm): Via [GND] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(206.6000 mm, 82.8900 mm): Track [BOOT] on F.Cu, length 1.0400 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(210.0000 mm, 85.2500 mm): Track [BOOT] on F.Cu, length 3.8000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(213.8000 mm, 85.2500 mm): Track [BOOT] on F.Cu, length 0.1414 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(207.6400 mm, 82.8900 mm): Track [BOOT] on F.Cu, length 3.3375 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(185.0000 mm, 83.8000 mm): Track [EN] on F.Cu, length 1.4142 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(184.0000 mm, 76.0000 mm): Track [EN] on F.Cu, length 2.8284 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(189.1000 mm, 68.9200 mm): Track [EN] on F.Cu, length 2.6200 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(181.0000 mm, 85.6500 mm): Track [EN] on F.Cu, length 3.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(185.0000 mm, 85.2500 mm): Track [EN] on F.Cu, length 1.4500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(186.4800 mm, 68.9200 mm): Track [EN] on F.Cu, length 0.6788 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(186.0000 mm, 74.0000 mm): Track [EN] on F.Cu, length 4.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(184.6000 mm, 85.6500 mm): Track [EN] on F.Cu, length 0.5657 mm
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(184.0000 mm, 82.8000 mm): Via [EN] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(184.0000 mm, 76.0000 mm): Via [EN] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(193.2000 mm, 54.4000 mm): Track [+3V3] on F.Cu, length 3.1806 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(181.5500 mm, 79.6000 mm): Track [+3V3] on F.Cu, length 2.8500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(178.8000 mm, 74.0000 mm): Track [+3V3] on F.Cu, length 3.3941 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(190.3010 mm, 67.2810 mm): Track [+3V3] on F.Cu, length 8.7800 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(186.0000 mm, 67.5750 mm): Track [+3V3] on F.Cu, length 3.0250 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(189.9320 mm, 67.6500 mm): Track [+3V3] on F.Cu, length 0.5218 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(187.6000 mm, 55.8000 mm): Track [+3V3] on F.Cu, length 4.2000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(190.9800 mm, 88.4000 mm): Track [+3V3] on F.Cu, length 12.4451 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(195.4490 mm, 52.1510 mm): Track [+3V3] on F.Cu, length 10.5020 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(182.1800 mm, 79.6000 mm): Track [+3V3] on F.Cu, length 0.6300 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(189.0250 mm, 67.5750 mm): Track [+3V3] on F.Cu, length 0.1061 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(189.1000 mm, 67.6500 mm): Track [+3V3] on F.Cu, length 0.8320 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(175.2500 mm, 79.6000 mm): Track [+3V3] on F.Cu, length 1.8975 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(190.3010 mm, 58.5010 mm): Track [+3V3] on F.Cu, length 3.8198 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(181.2000 mm, 68.0000 mm): Track [+3V3] on F.Cu, length 4.3750 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(215.4000 mm, 54.3000 mm): Track [+3V3] on F.Cu, length 6.7000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(173.3525 mm, 79.6000 mm): Track [+3V3] on F.Cu, length 3.6098 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(181.2000 mm, 71.6000 mm): Track [+3V3] on F.Cu, length 3.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(181.5500 mm, 76.7500 mm): Track [+3V3] on F.Cu, length 3.8891 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(185.5750 mm, 68.0000 mm): Track [+3V3] on F.Cu, length 0.6010 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(205.9510 mm, 52.1510 mm): Track [+3V3] on F.Cu, length 3.4634 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(208.7000 mm, 54.3000 mm): Track [+3V3] on F.Cu, length 0.4243 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(191.8000 mm, 55.8000 mm): Track [+3V3] on F.Cu, length 1.9799 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(175.2500 mm, 79.6000 mm): Track [+3V3] on F.Cu, length 6.3000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.6334 mm, 74.2500 mm): Track [VBUS] on F.Cu, length 0.5666 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(154.2000 mm, 71.0000 mm): Track [VBUS] on F.Cu, length 3.5000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(156.9250 mm, 75.2000 mm): Track [VBUS] on F.Cu, length 0.7584 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(157.6834 mm, 75.2000 mm): Track [VBUS] on F.Cu, length 1.3435 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(161.8000 mm, 74.2500 mm): Track [VBUS] on F.Cu, length 0.2828 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(154.2000 mm, 77.8000 mm): Track [VBUS] on F.Cu, length 0.2828 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(154.2000 mm, 74.5000 mm): Track [VBUS] on F.Cu, length 0.9899 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(154.9000 mm, 75.2000 mm): Track [VBUS] on F.Cu, length 2.0250 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(154.2000 mm, 74.5000 mm): Track [VBUS] on F.Cu, length 3.3000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.2000 mm, 74.2500 mm): Track [VBUS] on F.Cu, length 2.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(157.8114 mm, 74.0114 mm): Track [/Buck_SW] on F.Cu, length 0.6477 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(165.1500 mm, 75.9500 mm): Track [/Buck_SW] on F.Cu, length 1.9092 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(171.8000 mm, 72.0000 mm): Track [/Buck_SW] on F.Cu, length 0.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(167.2500 mm, 75.9500 mm): Track [/Buck_SW] on F.Cu, length 2.0500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(157.1636 mm, 74.0114 mm): Track [/Buck_SW] on F.Cu, length 0.3375 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(171.2000 mm, 72.0000 mm): Track [/Buck_SW] on F.Cu, length 5.5861 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(165.2000 mm, 75.9500 mm): Track [/Buck_SW] on F.Cu, length 0.0500 mm
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(163.8000 mm, 74.6000 mm): Via [/Buck_SW] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(157.8114 mm, 74.0114 mm): Via [/Buck_SW] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(165.2000 mm, 74.0500 mm): Track [/Buck_VBST] on F.Cu, length 0.3500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(160.4000 mm, 73.0000 mm): Track [/Buck_VBST] on F.Cu, length 0.9000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.5000 mm, 73.0000 mm): Track [/Buck_VBST] on F.Cu, length 0.4243 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(164.8500 mm, 74.0500 mm): Track [/Buck_VBST] on F.Cu, length 1.2021 mm
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(164.0000 mm, 73.2000 mm): Via [/Buck_VBST] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(160.4000 mm, 73.0000 mm): Via [/Buck_VBST] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(166.7000 mm, 81.6000 mm): Track [/Buck_OUT] on F.Cu, length 0.1000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(160.3500 mm, 82.3500 mm): Track [/Buck_OUT] on F.Cu, length 7.9500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(160.8000 mm, 82.8000 mm): Track [/Buck_OUT] on F.Cu, length 0.6364 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(171.8000 mm, 74.4000 mm): Track [/Buck_OUT] on F.Cu, length 2.0000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(166.7000 mm, 81.6000 mm): Track [/Buck_OUT] on F.Cu, length 1.9000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(166.6000 mm, 81.6000 mm): Track [/Buck_OUT] on F.Cu, length 1.6971 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(165.4000 mm, 82.8000 mm): Track [/Buck_OUT] on F.Cu, length 4.2000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(169.8000 mm, 74.4000 mm): Track [/Buck_OUT] on F.Cu, length 5.9397 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(161.2000 mm, 82.8000 mm): Track [/Buck_OUT] on F.Cu, length 0.4000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(166.7000 mm, 79.7000 mm): Track [/Buck_OUT] on F.Cu, length 1.5556 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(170.4000 mm, 87.0000 mm): Track [+5V] on F.Cu, length 3.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(174.8000 mm, 82.3500 mm): Track [+5V] on F.Cu, length 0.6364 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(174.8000 mm, 86.2000 mm): Track [+5V] on F.Cu, length 1.4000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(169.9750 mm, 87.4250 mm): Track [+5V] on F.Cu, length 5.5750 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(169.8000 mm, 87.0000 mm): Track [+5V] on F.Cu, length 0.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(174.0000 mm, 87.0000 mm): Track [+5V] on F.Cu, length 1.1314 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(170.4000 mm, 87.0000 mm): Track [+5V] on F.Cu, length 0.6010 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(168.0000 mm, 85.4500 mm): Track [+5V] on F.Cu, length 2.7931 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(168.0000 mm, 81.6000 mm): Track [+5V] on F.Cu, length 3.8500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(174.8000 mm, 84.8000 mm): Track [+5V] on F.Cu, length 2.4500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.4000 mm, 64.8000 mm): Track [/solar_vbus] on F.Cu, length 1.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(162.0000 mm, 73.1500 mm): Track [/solar_vbus] on F.Cu, length 2.5500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(160.0000 mm, 68.0000 mm): Track [/solar_vbus] on F.Cu, length 0.4000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(166.8100 mm, 66.4100 mm): Track [/solar_vbus] on F.Cu, length 0.0141 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(166.8100 mm, 67.6500 mm): Track [/solar_vbus] on F.Cu, length 1.2400 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(161.6000 mm, 68.6000 mm): Track [/solar_vbus] on F.Cu, length 0.9500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(173.2000 mm, 65.6000 mm): Track [/solar_vbus] on F.Cu, length 0.2828 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(160.4000 mm, 68.0000 mm): Track [/solar_vbus] on F.Cu, length 0.4950 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(161.6000 mm, 67.6500 mm): Track [/solar_vbus] on F.Cu, length 1.2500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(171.0000 mm, 65.6000 mm): Track [/solar_vbus] on F.Cu, length 2.2000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.4000 mm, 66.4000 mm): Track [/solar_vbus] on F.Cu, length 2.2627 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(160.3500 mm, 67.6500 mm): Track [/solar_vbus] on F.Cu, length 0.4950 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(160.7500 mm, 67.6500 mm): Track [/solar_vbus] on F.Cu, length 4.8400 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(162.0000 mm, 70.6000 mm): Track [/solar_vbus] on F.Cu, length 0.5657 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(166.8100 mm, 67.6500 mm): Track [/solar_vbus] on F.Cu, length 1.2200 mm
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(161.6000 mm, 68.6000 mm): Via [/solar_vbus] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(166.8000 mm, 66.4000 mm): Via [/solar_vbus] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(171.0000 mm, 65.6000 mm): Via [/solar_vbus] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(161.6000 mm, 70.2000 mm): Via [/solar_vbus] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(154.2000 mm, 68.0000 mm): Track [/pmos_G] on F.Cu, length 2.5000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(156.7000 mm, 68.0000 mm): Track [/pmos_G] on F.Cu, length 0.7000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(157.4000 mm, 68.0000 mm): Track [/pmos_G] on F.Cu, length 1.9799 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.8000 mm, 69.4000 mm): Track [/pmos_G] on F.Cu, length 7.4000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(156.3250 mm, 64.6000 mm): Track [Net-(D2-K)] on F.Cu, length 0.2828 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(154.4000 mm, 64.6000 mm): Track [Net-(D2-K)] on F.Cu, length 1.9250 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.0000 mm, 80.5250 mm): Track [Net-(D3-K)] on F.Cu, length 0.5657 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.0000 mm, 77.4000 mm): Track [Net-(D3-K)] on F.Cu, length 3.1250 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(175.8000 mm, 72.1750 mm): Track [Net-(D4-K)] on F.Cu, length 2.9500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(178.7500 mm, 72.1750 mm): Track [Net-(D4-K)] on F.Cu, length 0.0707 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(201.4000 mm, 79.6000 mm): Track [TX] on F.Cu, length 2.2627 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(205.0990 mm, 85.9010 mm): Track [TX] on F.Cu, length 0.4257 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(203.4100 mm, 70.1900 mm): Track [TX] on F.Cu, length 2.8426 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(201.1400 mm, 88.4000 mm): Track [TX] on F.Cu, length 3.5341 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(205.4000 mm, 81.8000 mm): Track [TX] on F.Cu, length 0.8485 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(205.4000 mm, 85.6000 mm): Track [TX] on F.Cu, length 3.8000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(203.6390 mm, 85.9010 mm): Track [TX] on F.Cu, length 1.4600 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(201.4000 mm, 72.2000 mm): Track [TX] on F.Cu, length 7.4000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(204.8000 mm, 81.2000 mm): Track [TX] on F.Cu, length 1.8000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(206.6000 mm, 70.1900 mm): Track [TX] on F.Cu, length 3.1900 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(204.3660 mm, 82.8840 mm): Track [RX] on F.Cu, length 2.3500 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(204.7400 mm, 71.4600 mm): Track [RX] on F.Cu, length 2.7436 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(202.8000 mm, 73.4000 mm): Track [RX] on F.Cu, length 5.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(201.0000 mm, 81.6000 mm): Track [RX] on F.Cu, length 0.5657 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(201.0000 mm, 80.8000 mm): Track [RX] on F.Cu, length 0.8000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(206.6000 mm, 71.4600 mm): Track [RX] on F.Cu, length 1.8600 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(203.4820 mm, 82.0000 mm): Track [RX] on F.Cu, length 1.2502 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(201.6000 mm, 85.4000 mm): Track [RX] on F.Cu, length 4.2426 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(201.4000 mm, 82.0000 mm): Track [RX] on F.Cu, length 2.0820 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(204.2000 mm, 85.4000 mm): Track [RX] on F.Cu, length 2.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(204.3660 mm, 85.2340 mm): Track [RX] on F.Cu, length 0.2348 mm
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(202.8000 mm, 79.0000 mm): Via [RX] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed (keepout area)
+    Rule: keepout area; error
+    @(201.0000 mm, 80.8000 mm): Via [RX] on F.Cu - B.Cu
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.7900 mm, 93.6000 mm): Track [/USBC_VBUS] on F.Cu, length 0.8100 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.7160 mm, 93.4840 mm): Track [/USBC_VBUS] on F.Cu, length 0.1640 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.7160 mm, 89.1965 mm): Track [/USBC_VBUS] on F.Cu, length 4.2875 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.3195 mm, 88.8000 mm): Track [/USBC_VBUS] on F.Cu, length 0.5607 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.6000 mm, 93.6000 mm): Track [/USBC_VBUS] on F.Cu, length 0.2828 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(159.8000 mm, 93.8000 mm): Track [/USBC_VBUS] on F.Cu, length 4.6000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.7900 mm, 88.8000 mm): Track [/USBC_VBUS] on F.Cu, length 0.5295 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(157.2500 mm, 90.9500 mm): Track [/USBC_D+] on F.Cu, length 0.8000 mm
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(158.7900 mm, 90.9500 mm): Track [/USBC_D+] on F.Cu, length 1.5400 mm
+[hole_clearance]: Hole clearance violation (pad clearance 0.2500 mm; actual 0.1944 mm)
+    Local override; error
+    @(158.7900 mm, 94.4000 mm): Pad A12 [GND] of J3 on F.Cu
+    @(157.7150 mm, 94.0900 mm): NPTH pad of J3
+[hole_clearance]: Hole clearance violation (pad clearance 0.2500 mm; actual 0.1944 mm)
+    Local override; error
+    @(158.7900 mm, 94.4000 mm): Pad B1 [GND] of J3 on F.Cu
+    @(157.7150 mm, 94.0900 mm): NPTH pad of J3
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.1900 mm)
+    Rule: board setup constraints; error
+    @(157.7150 mm, 88.3100 mm): NPTH pad of J3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(194.9500 mm, 73.2450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(194.9500 mm, 74.6450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(195.6500 mm, 72.5450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(195.6500 mm, 73.9450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(195.6500 mm, 75.3450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(196.3500 mm, 73.2450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(196.3500 mm, 74.6450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(197.0500 mm, 72.5450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(197.0500 mm, 73.9450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(197.0500 mm, 75.3450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(197.7500 mm, 73.2450 mm): PTH pad 39 [GND] of U3
+[padstack]: Padstack is questionable (PTH pad hole leaves no copper)
+    Local override; warning
+    @(197.7500 mm, 74.6450 mm): PTH pad 39 [GND] of U3
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(193.5200 mm, 88.4000 mm): PTH pad 5 [GND] of J1
+    @(193.5200 mm, 88.4000 mm): Via [GND] on F.Cu - B.Cu
+[holes_co_located]: Drilled holes co-located
+    Local override; warning
+    @(193.5200 mm, 88.4000 mm): PTH pad 5 [GND] of J1
+    @(193.5200 mm, 88.4000 mm): Via [GND] on F.Cu - B.Cu
+[lib_footprint_mismatch]: Footprint 'LED_0805_2012Metric' does not match copy in library 'LED_SMD'
+    Local override; warning
+    @(157.4625 mm, 64.8000 mm): Footprint D2
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(161.2000 mm, 81.8875 mm): Footprint R6
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(210.0000 mm, 86.2000 mm): Footprint C1
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(185.0000 mm, 86.2000 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'SOT-23-6' does not match copy in library 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(158.0625 mm, 74.2500 mm): Footprint U2
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(215.4000 mm, 55.2500 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'CP_EIA-3216-18_Kemet-A' does not match copy in library 'Capacitor_Tantalum_SMD'
+    Local override; warning
+    @(170.8000 mm, 80.8000 mm): Footprint C13
+[lib_footprint_mismatch]: Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(155.0900 mm, 84.8000 mm): Footprint R11
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(157.0875 mm, 77.4000 mm): Footprint R9
+[lib_footprint_mismatch]: Footprint 'D_3220_8050Metric' does not match copy in library 'Diode_SMD'
+    Local override; warning
+    @(164.4000 mm, 90.6125 mm): Footprint D5
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(153.4875 mm, 64.6000 mm): Footprint R5
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(155.0000 mm, 81.8500 mm): Footprint C10
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(181.2000 mm, 67.0500 mm): Footprint C12
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(153.0500 mm, 78.0000 mm): Footprint C6
+[lib_footprint_mismatch]: Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(154.8900 mm, 97.4000 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(153.2875 mm, 68.0000 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'LED_0805_2012Metric' does not match copy in library 'LED_SMD'
+    Local override; warning
+    @(158.4000 mm, 81.8625 mm): Footprint D3
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(152.4000 mm, 81.4000 mm): Footprint C9
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(212.8000 mm, 55.2000 mm): Footprint C7
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(183.4000 mm, 67.0000 mm): Footprint C14
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal' does not match copy in library 'Connector_USB'
+    Local override; warning
+    @(155.1100 mm, 91.2000 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'JST_PHD_B8B-PHDSS_2x04_P2.00mm_Vertical' does not match copy in library 'Connector_JST'
+    Local override; warning
+    @(208.4000 mm, 56.6000 mm): Footprint NRFMODULE
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(153.2500 mm, 71.0000 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(175.8000 mm, 73.0875 mm): Footprint R10
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(173.8500 mm, 84.8000 mm): Footprint C11
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(157.8875 mm, 71.0000 mm): Footprint R8
+[lib_footprint_mismatch]: Footprint 'ESP32-WROOM-32U' does not match copy in library 'RF_Module'
+    Local override; warning
+    @(197.8500 mm, 74.6350 mm): Footprint U3
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(165.2000 mm, 75.0000 mm): Footprint C8
+[lib_footprint_mismatch]: Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(153.2500 mm, 74.5000 mm): Footprint C5
+[lib_footprint_mismatch]: Footprint 'LED_0805_2012Metric' does not match copy in library 'LED_SMD'
+    Local override; warning
+    @(178.8000 mm, 73.0625 mm): Footprint D4
+[lib_footprint_mismatch]: Footprint 'PinSocket_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
+    Local override; warning
+    @(203.6800 mm, 88.4000 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(186.0000 mm, 68.4875 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(161.6000 mm, 77.9125 mm): Footprint R7
+
+** Found 0 unconnected pads **
+
+** Found 5 Footprint errors **
+[footprint_symbol_mismatch]: Value (J3) doesn't match symbol value (USB_C)
+    Local override; warning
+    @(155.1100 mm, 91.2000 mm): Footprint J3
+[missing_footprint]: Missing footprint J4 (Conn_01x04_Pin)
+    Local override; warning
+[missing_footprint]: Missing footprint J7 (Conn_02x04_Odd_Even)
+    Local override; warning
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(181.6000 mm, 55.8000 mm): Footprint LED
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(208.4000 mm, 56.6000 mm): Footprint NRFMODULE
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
