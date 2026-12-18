@@ -181,4 +181,4 @@ docs/
 ---
 
 **Designed by Pawan Chandra Pathak** — Embedded Hardware Engineer · KiCad · ESP32 · RF
-*Private repository.*
+*All rights reserved. Shared for portfolio viewing only; not licensed for reuse or manufacture.*
